@@ -1,0 +1,19 @@
+[project]
+name = "alien-genome"
+version = "1.0.0"
+description = "A transformer written from scratch, trained on a synthetic alien genome and reverse-engineered (grokking, modular arithmetic, Fourier circles)"
+requires-python = ">=3.11"
+dependencies = [
+    "huggingface-hub>=0.30",
+    "matplotlib>=3.9",
+    "numpy>=1.26",
+    "safetensors>=0.4",
+    "tokenizers>=0.20",
+    "torch>=2.4",
+]
+
+[dependency-groups]
+dev = ["jupyterlab>=4", "ipykernel"]
+
+[tool.uv]
+package = false  # the code is used in place, from the root of the repository

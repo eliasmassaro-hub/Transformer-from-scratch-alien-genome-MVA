@@ -1,0 +1,396 @@
+{
+  "codon_length": 5,
+  "synonyms": [
+    [
+      "AAACA",
+      "ACCCU"
+    ],
+    [
+      "AAGUA",
+      "CGAGY"
+    ],
+    [
+      "AAYYC",
+      "UGYAG"
+    ],
+    [
+      "AAYYU",
+      "GAGGY"
+    ],
+    [
+      "ACAAY",
+      "UAACY"
+    ],
+    [
+      "ACGUA",
+      "GUAAA"
+    ],
+    [
+      "AGAGY",
+      "AGGCA"
+    ],
+    [
+      "AGCCG",
+      "CCYYU"
+    ],
+    [
+      "AGCCU",
+      "YYUGG"
+    ],
+    [
+      "AGUUY",
+      "UCYAC"
+    ],
+    [
+      "AGYAA",
+      "GUUYY"
+    ],
+    [
+      "AGYYC",
+      "AUGYY"
+    ],
+    [
+      "AUACA",
+      "UUAUY"
+    ],
+    [
+      "AUCCY",
+      "YUGCU"
+    ],
+    [
+      "AUCYC",
+      "CUAYY"
+    ],
+    [
+      "AUCYY",
+      "UUCAU"
+    ],
+    [
+      "AUYCC",
+      "GYUUG"
+    ],
+    [
+      "AUYYU",
+      "CUGAY"
+    ],
+    [
+      "AYUGU",
+      "UUUYA"
+    ],
+    [
+      "AYUUC",
+      "GUGUY"
+    ],
+    [
+      "AYUYA",
+      "YACGA"
+    ],
+    [
+      "AYYCC",
+      "UYUCG"
+    ],
+    [
+      "CAAGY",
+      "CYUUG"
+    ],
+    [
+      "CAAUG",
+      "UAGCA"
+    ],
+    [
+      "CACUU",
+      "YGYUC"
+    ],
+    [
+      "CAGAA",
+      "GGAUC"
+    ],
+    [
+      "CCACG",
+      "YGACC"
+    ],
+    [
+      "CCCAY",
+      "GCGYA"
+    ],
+    [
+      "CGCUU",
+      "YCUCA"
+    ],
+    [
+      "CGGCY",
+      "YCYGC"
+    ],
+    [
+      "CGUUU",
+      "UAYUU"
+    ],
+    [
+      "CUAAC",
+      "UGCGY"
+    ],
+    [
+      "CUCGC",
+      "CUUCY"
+    ],
+    [
+      "CUGAA",
+      "UCGCY"
+    ],
+    [
+      "CUGAG",
+      "GGCYA"
+    ],
+    [
+      "CUUGG",
+      "UGYCU"
+    ],
+    [
+      "CYAGC",
+      "YYCUY"
+    ],
+    [
+      "CYCAY",
+      "GAGCC"
+    ],
+    [
+      "GACCA",
+      "YYUCU"
+    ],
+    [
+      "GAUYY",
+      "YCCCC"
+    ],
+    [
+      "GAYCU",
+      "YCGGC"
+    ],
+    [
+      "GAYYG",
+      "GGGCC"
+    ],
+    [
+      "GCCGY",
+      "YGCYY"
+    ],
+    [
+      "GCCYC",
+      "YAUGG"
+    ],
+    [
+      "GCGGG",
+      "YGGCU"
+    ],
+    [
+      "GGAUA",
+      "UAGGC"
+    ],
+    [
+      "GGGAY",
+      "YGUAC"
+    ],
+    [
+      "GGGUG",
+      "YGAAY"
+    ],
+    [
+      "GGYCY",
+      "YCAYG"
+    ],
+    [
+      "GYAUC",
+      "UCCAA"
+    ],
+    [
+      "GYAYA",
+      "UUCGU"
+    ],
+    [
+      "UAAAG",
+      "YCAAC"
+    ],
+    [
+      "UAGCY",
+      "UCAAC"
+    ],
+    [
+      "UAYGU",
+      "YUYYC"
+    ],
+    [
+      "UCAUA",
+      "YCUGG"
+    ],
+    [
+      "UGUAG",
+      "UGUGU"
+    ],
+    [
+      "UUGGC",
+      "YUACA"
+    ],
+    [
+      "UUUUA",
+      "YGCGU"
+    ],
+    [
+      "UYCYU",
+      "YGCYC"
+    ],
+    [
+      "YCYAU",
+      "YYAYU"
+    ],
+    [
+      "YUCAY",
+      "YYACY"
+    ]
+  ],
+  "generic": {
+    "accuracy_by_window": {
+      "1": 0.008849999867379665,
+      "2": 0.9914000034332275,
+      "3": 0.993399977684021,
+      "full": 0.9938499927520752
+    }
+  },
+  "focused": {
+    "memorization_step": 1000,
+    "generalization_step": 10000,
+    "key_frequencies": [
+      11,
+      30,
+      1
+    ]
+  },
+  "p": 61,
+  "rule": {
+    "a": 1,
+    "b": 1,
+    "c": 32
+  },
+  "labels": {
+    "AAACA": 0,
+    "AAGUA": 1,
+    "AAYYC": 44,
+    "AAYYU": 27,
+    "ACAAY": 35,
+    "ACCCU": 0,
+    "ACGUA": 37,
+    "AGAGY": 45,
+    "AGCCG": 49,
+    "AGCCU": 31,
+    "AGGCA": 45,
+    "AGUUY": 26,
+    "AGYAA": 33,
+    "AGYYC": 55,
+    "AUACA": 50,
+    "AUCCY": 51,
+    "AUCYC": 20,
+    "AUCYY": 18,
+    "AUGYY": 55,
+    "AUYCC": 13,
+    "AUYYU": 59,
+    "AYUGU": 11,
+    "AYUUC": 14,
+    "AYUYA": 24,
+    "AYYCC": 22,
+    "CAAGY": 19,
+    "CAAUG": 56,
+    "CACUU": 32,
+    "CAGAA": 6,
+    "CCACG": 15,
+    "CCCAY": 47,
+    "CCYYU": 49,
+    "CGAGY": 1,
+    "CGCUU": 4,
+    "CGGCY": 48,
+    "CGUUU": 38,
+    "CUAAC": 8,
+    "CUAYY": 20,
+    "CUCGC": 9,
+    "CUGAA": 40,
+    "CUGAG": 25,
+    "CUGAY": 59,
+    "CUUCY": 9,
+    "CUUGG": 7,
+    "CYAGC": 21,
+    "CYCAY": 54,
+    "CYUUG": 19,
+    "GACCA": 60,
+    "GAGCC": 54,
+    "GAGGY": 27,
+    "GAUYY": 36,
+    "GAYCU": 10,
+    "GAYYG": 29,
+    "GCCGY": 41,
+    "GCCYC": 57,
+    "GCGGG": 43,
+    "GCGYA": 47,
+    "GGAUA": 42,
+    "GGAUC": 6,
+    "GGCYA": 25,
+    "GGGAY": 12,
+    "GGGCC": 29,
+    "GGGUG": 16,
+    "GGYCY": 2,
+    "GUAAA": 37,
+    "GUGUY": 14,
+    "GUUYY": 33,
+    "GYAUC": 3,
+    "GYAYA": 34,
+    "GYUUG": 13,
+    "UAAAG": 28,
+    "UAACY": 35,
+    "UAGCA": 56,
+    "UAGCY": 58,
+    "UAGGC": 42,
+    "UAYGU": 17,
+    "UAYUU": 38,
+    "UCAAC": 58,
+    "UCAUA": 5,
+    "UCCAA": 3,
+    "UCGCY": 40,
+    "UCYAC": 26,
+    "UGCGY": 8,
+    "UGUAG": 30,
+    "UGUGU": 30,
+    "UGYAG": 44,
+    "UGYCU": 7,
+    "UUAUY": 50,
+    "UUCAU": 18,
+    "UUCGU": 34,
+    "UUGGC": 53,
+    "UUUUA": 46,
+    "UUUYA": 11,
+    "UYCYU": 23,
+    "UYUCG": 22,
+    "YACGA": 24,
+    "YAUGG": 57,
+    "YCAAC": 28,
+    "YCAYG": 2,
+    "YCCCC": 36,
+    "YCGGC": 10,
+    "YCUCA": 4,
+    "YCUGG": 5,
+    "YCYAU": 39,
+    "YCYGC": 48,
+    "YGAAY": 16,
+    "YGACC": 15,
+    "YGCGU": 46,
+    "YGCYC": 23,
+    "YGCYY": 41,
+    "YGGCU": 43,
+    "YGUAC": 12,
+    "YGYUC": 32,
+    "YUACA": 53,
+    "YUCAY": 52,
+    "YUGCU": 51,
+    "YUYYC": 17,
+    "YYACY": 52,
+    "YYAYU": 39,
+    "YYCUY": 21,
+    "YYUCU": 60,
+    "YYUGG": 31
+  }
+}
